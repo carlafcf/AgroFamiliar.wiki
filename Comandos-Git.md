@@ -1,12 +1,12 @@
-### Criação de projeto ###
+### Criação de projeto
 
 `git clone ssh_repositorio`
 
-### Atualização dos arquivos no repositório local ###
+### Atualização dos arquivos no repositório local
 
 `git pull origin nome_branch` _em **nome_branch** pode ser **master**, ou o nome de uma branch_
 
-### Branches ###
+### Branches
 
 `git branch` _lista as branches atuais, e indica a que você está_
 
@@ -29,3 +29,7 @@ Para isso, siga os seguintes passos:
 1. Garanta que você está na branch MASTER. Se não estiver, faça `git checkout master`
 2. Garanta que a ramificação receptora e a que será mesclada estão em sua versão mais atual: `git fetch` e em seguida `git pull`
 3. `git merge nome_branch_que_sera_unida`
+
+### Fechando uma issue através do commit
+
+Coloque em parte da mensagem do commit o seguinte texto: `close #id`, sendo ID o número da issue que está sendo fechada.
